@@ -1,0 +1,4 @@
+virtual_environment/
+__pycache__
+.cache
+.env
